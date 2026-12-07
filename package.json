@@ -23,7 +23,7 @@
     "lodash-es": "4.17.23",
     "p-memoize": "8.0.0",
     "tailwindcss": "4.1.18",
-    "terser": "5.46.0",
+    "terser": "5.51.3",
     "typescript": "5.9.3",
     "unplugin-auto-import": "21.0.0",
     "unplugin-vue-components": "31.0.0",
